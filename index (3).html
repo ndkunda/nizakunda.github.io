@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Niza Kunda | Actuarial Science Graduate &amp; Aspiring Data Scientist</title>
+<meta name="description" content="Portfolio of Niza Kunda, an Actuarial Science graduate from the University of Zambia with experience in data analytics and business development, based in Lusaka, Zambia.">
+<meta name="theme-color" content="#0e1a2b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Niza Kunda | Portfolio">
+<meta property="og:description" content="Actuarial Science graduate · Data analytics · Aspiring data scientist. Lusaka, Zambia.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1a2b'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23ffffff'%3ENK%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+
+<style>
+/* ---------- Design tokens ---------- */
+:root{
+  --ink:#0e1a2b;
+  --text:#1f2937;
+  --muted:#5a6575;
+  --paper:#faf9f6;
+  --card:#ffffff;
+  --line:#e6e3db;
+  --accent:#0b6e63;
+  --accent-soft:#e3f1ee;
+  --on-dark:#e8edf3;
+  --on-dark-muted:#9fb1c5;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --radius:16px;
+  --shadow:0 1px 2px rgba(14,26,43,.04),0 10px 28px rgba(14,26,43,.06);
+}
+
+/* ---------- Base ---------- */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;color-scheme:light}
+body{margin:0;background:var(--paper);color:var(--text);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+[hidden],html.js [data-link]:not([href]){display:none!important}
+img,svg{max-width:100%}
+a{color:var(--accent);text-underline-offset:3px}
+h1,h2,h3{color:var(--ink);margin:0}
+p{margin:0 0 16px}
+ul{margin:0;padding:0;list-style:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;z-index:100;text-decoration:none}
+.skip:focus{left:16px}
+
+/* ---------- Navigation ---------- */
+.nav{position:sticky;top:0;z-index:50;background:rgba(250,249,246,.9);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;min-height:68px}
+.logo{font-family:var(--serif);font-weight:700;font-size:23px;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.logo span{color:var(--accent)}
+.links{display:flex;align-items:center;gap:28px;margin-left:auto}
+.links a{font-size:14.5px;font-weight:500;color:var(--muted);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;white-space:nowrap}
+.links a:hover,.links a[aria-current="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:10px;font:600 15px/1 var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease,border-color .15s ease,box-shadow .15s ease}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-primary:hover{background:#18304d;transform:translateY(-1px);box-shadow:0 8px 20px rgba(14,26,43,.2)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:#cdc8ba}
+.btn-ghost:hover{background:#fff;border-color:var(--ink)}
+.btn-sm{padding:9px 16px;font-size:14px}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-light:hover{background:#eef3f8;transform:translateY(-1px)}
+.btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-outline-light:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+
+/* ---------- Hero ---------- */
+.hero{padding:92px 0 84px}
+.hero .wrap{display:grid;grid-template-columns:1.3fr .8fr;gap:64px;align-items:center}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(48px,7.4vw,92px);line-height:.98;letter-spacing:-.03em;margin:0 0 24px}
+.role{font-size:clamp(19px,2.2vw,23px);line-height:1.45;color:var(--text);max-width:30ch;margin-bottom:14px;font-weight:500}
+.tagline{color:var(--muted);max-width:52ch;margin-bottom:30px}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);margin-top:30px}
+.status:before{content:"";width:9px;height:9px;border-radius:50%;background:#1f9d6b;box-shadow:0 0 0 4px #1f9d6b26;flex:none}
+
+.glance{position:relative;overflow:hidden;background:var(--ink);color:var(--on-dark);border-radius:24px;padding:34px 32px;box-shadow:0 24px 50px rgba(14,26,43,.22)}
+.glance:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 96%,rgba(255,255,255,.05) 96%),linear-gradient(90deg,transparent 96%,rgba(255,255,255,.05) 96%);background-size:30px 30px;pointer-events:none}
+.glance:after{content:"";position:absolute;width:260px;height:260px;right:-90px;top:-90px;border-radius:50%;background:radial-gradient(closest-side,rgba(62,207,184,.28),transparent);pointer-events:none}
+.glance>*{position:relative;z-index:1}
+.mono{font-family:var(--serif);font-size:54px;font-weight:600;letter-spacing:-.03em;line-height:1;color:#fff}
+.mono span{color:#3ecfb8}
+.glance .cap{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--on-dark-muted);margin:10px 0 24px}
+.glance dl{margin:0;display:grid;gap:18px}
+.glance dt{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark-muted);margin-bottom:3px}
+.glance dd{margin:0;font-size:15.5px;line-height:1.45;color:#fff}
+.glance .row{padding-top:18px;border-top:1px solid rgba(255,255,255,.12)}
+
+/* ---------- Sections ---------- */
+section{padding:92px 0;border-top:1px solid var(--line)}
+.sec-eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(32px,4.4vw,46px);line-height:1.1;letter-spacing:-.02em;margin-bottom:36px}
+h3{font-size:19px;line-height:1.3}
+.sub{font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:-.01em;margin:64px 0 24px}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.card h3{margin-bottom:14px}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{padding:6px 14px;background:var(--accent-soft);color:#064c44;border-radius:999px;font-size:14px;font-weight:500}
+.tag.neutral{background:#efede7;color:#3a4350}
+
+/* About */
+.about{display:grid;grid-template-columns:1.45fr 1fr;gap:64px;align-items:start}
+.lead{font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);line-height:1.45;color:var(--ink);letter-spacing:-.01em;margin-bottom:22px}
+
+/* Timeline */
+.timeline{position:relative;margin-left:8px;padding-left:34px;border-left:2px solid var(--line)}
+.job{position:relative;padding-bottom:40px}
+.job:last-child{padding-bottom:0}
+.job:before{content:"";position:absolute;left:-43px;top:7px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+.job.current:before{background:var(--accent);box-shadow:0 0 0 6px var(--accent-soft)}
+.when{font-size:13.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.job h3{font-size:22px;margin-bottom:2px}
+.org{color:var(--accent);font-weight:600;margin-bottom:14px}
+.points li{position:relative;padding-left:22px;margin:7px 0}
+.points li:before{content:"";position:absolute;left:0;top:.72em;width:8px;height:2px;background:var(--accent)}
+
+/* Education */
+.edu{display:grid;grid-template-columns:1fr auto;gap:8px 24px;align-items:start}
+.edu h3{margin-bottom:2px}
+.edu .years{font-size:13.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.edu .badge{display:inline-block;margin-top:2px;font-size:13px;font-weight:600;color:#064c44;background:var(--accent-soft);padding:3px 12px;border-radius:999px}
+.edu .full{grid-column:1/-1;margin-top:10px}
+.edu .label{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+
+/* Projects */
+.card.project{display:grid;grid-template-columns:1.05fr 1fr;padding:0;overflow:hidden}
+.project .viz{background:var(--ink);padding:30px 28px 22px;display:flex;flex-direction:column;justify-content:center;position:relative}
+.project .viz svg{width:100%;height:auto;display:block}
+.project .viz .note{font-size:12px;color:var(--on-dark-muted);margin-top:14px;letter-spacing:.03em}
+.project .body{padding:40px 38px;display:flex;flex-direction:column;justify-content:center}
+.project .body h3{font-family:var(--serif);font-size:28px;line-height:1.2;letter-spacing:-.01em;margin:4px 0 14px}
+.project .tags{margin:6px 0 24px}
+.soon{margin-top:22px;border:1.5px dashed #cfcabc;border-radius:var(--radius);padding:24px 28px;display:flex;align-items:center;gap:18px;color:var(--muted);background:transparent}
+.soon strong{color:var(--ink);display:block;font-size:16px}
+.soon .ico{width:42px;height:42px;border-radius:12px;background:#efede7;display:grid;place-items:center;flex:none}
+.soon .ico svg{width:20px;height:20px;stroke:#5a6575}
+
+/* Skills */
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 34px}
+.cert .issuer{font-weight:700;color:var(--ink);font-size:15.5px;margin-bottom:6px}
+.cert li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.cert li:last-child{border-bottom:0}
+.cert li span:last-child{color:var(--muted);white-space:nowrap;font-size:14px}
+.cert .what{color:var(--text)}
+
+/* Leadership */
+.roles li{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.roles li:first-child{padding-top:0}
+.roles li:last-child{border-bottom:0;padding-bottom:0}
+.roles .r{font-weight:600;color:var(--ink)}
+.roles .d{color:var(--muted);font-size:14.5px;white-space:nowrap}
+
+/* Contact */
+.contact{background:var(--ink);color:var(--on-dark);border-top:0}
+.contact h2{color:#fff;margin-bottom:18px}
+.contact .sec-eyebrow{color:#3ecfb8}
+.contact p{color:var(--on-dark-muted);max-width:56ch;font-size:18px}
+.contact .btn-row{margin-top:30px}
+footer{background:#0a1422;color:var(--on-dark-muted);font-size:14px;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#cdd8e4;text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer .f-links{display:flex;gap:22px}
+
+/* Reveal on scroll */
+@media (prefers-reduced-motion:no-preference){
+  html.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+  html.js .reveal.in{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ---------- Responsive ---------- */
+@media (max-width:900px){
+  .hero{padding:56px 0 56px}
+  .hero .wrap,.about,.card.project,.grid-2,.certs{grid-template-columns:1fr}
+  .hero .wrap{gap:40px}
+  .about{gap:32px}
+  section{padding:64px 0}
+  .project .body{padding:30px 26px}
+  .nav .wrap{flex-wrap:wrap;gap:6px 16px;padding-top:12px;padding-bottom:8px;min-height:0}
+  .nav-cta{margin-left:auto}
+  .links{order:3;width:100%;margin-left:0;gap:22px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+  .links::-webkit-scrollbar{display:none}
+  html{scroll-padding-top:116px}
+  .edu{grid-template-columns:1fr}
+  .roles li{flex-direction:column;gap:2px}
+}
+@media (max-width:520px){
+  .wrap{padding:0 20px}
+  .btn{padding:12px 18px}
+  .card{padding:22px}
+  .timeline{padding-left:26px}
+  .job:before{left:-35px}
+}
+
+/* ---------- Print ---------- */
+@media print{
+  .nav,.skip,.glance,.btn-row,.viz,.soon{display:none!important}
+  body{background:#fff;font-size:12pt}
+  section{padding:18pt 0;border-top:1px solid #ccc;break-inside:avoid}
+  .contact,footer{background:#fff;color:#000}
+  .contact h2,.contact p{color:#000}
+  .card{box-shadow:none}
+  .card.project{display:block}
+  html.js .reveal{opacity:1!important;transform:none!important}
+}
+</style>
+</head>
+
+<body>
+
+<!-- =====================================================================
+     EDIT YOUR LINKS HERE
+     This is the only place you need to touch to add your links.
+     - linkedin : your LinkedIn profile (already filled in)
+     - cv       : your CV. Either a file saved next to this index.html
+                  (e.g. "Niza_Kunda_CV.pdf") or a full https:// link
+     - elnino   : the page for your El Nino / maize project (GitHub repo,
+                  notebook, or PDF report saved next to this file)
+     Leave a link as "" and every button for it hides automatically,
+     so the site never shows a dead link.
+     ===================================================================== -->
+<script>
+const LINKS = {
+  linkedin: "https://www.linkedin.com/in/nizakunda",
+  cv:       "",
+  elnino:   ""
+};
+</script>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Niza Kunda, back to top">NK<span>.</span></a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <!-- CV button (link comes from LINKS.cv above) -->
+    <a class="btn btn-ghost btn-sm nav-cta" data-link="cv">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
+      CV
+    </a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Portfolio &middot; Lusaka, Zambia</div>
+        <h1>Niza<br>Kunda.</h1>
+        <p class="role">Actuarial Science graduate &middot; Data analytics &middot; Aspiring data scientist</p>
+        <p class="tagline">Connecting quantitative thinking, technology and business to solve meaningful problems.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#projects">
+            Explore my work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m0 0l-5-5m5 5l-5 5"/></svg>
+          </a>
+          <!-- CV button (link comes from LINKS.cv above) -->
+          <a class="btn btn-ghost" data-link="cv">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
+            Download CV
+          </a>
+          <!-- LinkedIn button (link comes from LINKS.linkedin above) -->
+          <a class="btn btn-ghost" data-link="linkedin">LinkedIn</a>
+        </div>
+        <div class="status">Open to opportunities in data analytics, actuarial services and risk management</div>
+      </div>
+
+      <aside class="glance reveal" aria-label="At a glance">
+        <div class="mono">NK<span>.</span></div>
+        <div class="cap">Data &middot; Risk &middot; Strategy</div>
+        <dl>
+          <div class="row"><dt>Education</dt><dd>BSc Actuarial Science, University of Zambia (Graduate Merit)</dd></div>
+          <div class="row"><dt>Currently</dt><dd>Business Development Assistant, Kiyona Energy Limited</dd></div>
+          <div class="row"><dt>Toolkit</dt><dd>Python &middot; R &middot; SQL &middot; Microsoft Excel</dd></div>
+          <div class="row"><dt>Based in</dt><dd>Lusaka, Zambia</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </header>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-eyebrow">01 &middot; Profile</div>
+      <h2>About me</h2>
+      <div class="about">
+        <div class="reveal">
+          <p class="lead">I am an Actuarial Science graduate with a strong interest in data science, financial risk and technology. I bring a quantitative academic foundation, early professional experience in analytics and business development, and a commitment to continuous learning.</p>
+          <p class="muted">I am interested in using data to support better decisions, understand uncertainty and address real-world business challenges.</p>
+        </div>
+        <div class="card reveal">
+          <h3>Focus areas</h3>
+          <div class="tags">
+            <span class="tag">Data analytics</span>
+            <span class="tag">Forecasting</span>
+            <span class="tag">Financial risk</span>
+            <span class="tag">Financial modelling</span>
+            <span class="tag">Renewable energy</span>
+            <span class="tag">Business development</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE & EDUCATION ============ -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec-eyebrow">02 &middot; Career</div>
+      <h2>Professional experience</h2>
+
+      <div class="timeline">
+        <article class="job current reveal">
+          <div class="when">May 2026 &ndash; Present</div>
+          <h3>Business Development Assistant</h3>
+          <div class="org">Kiyona Energy Limited</div>
+          <ul class="points">
+            <li>Managed CRM and business communications.</li>
+            <li>Built financial models in Microsoft Excel.</li>
+            <li>Worked with renewable energy contracts.</li>
+            <li>Worked on energy and power trading.</li>
+          </ul>
+        </article>
+        <article class="job reveal">
+          <div class="when">November 2025 &ndash; May 2026</div>
+          <h3>Data Analyst Intern</h3>
+          <div class="org">Engineering Institution of Zambia</div>
+          <ul class="points">
+            <li>Performed data entry and data migration in Microsoft Excel.</li>
+            <li>Worked on voter registration regulation.</li>
+          </ul>
+        </article>
+      </div>
+
+      <h2 class="sub">Education</h2>
+      <div class="card edu reveal">
+        <div>
+          <h3>BSc Actuarial Science</h3>
+          <div class="muted">University of Zambia</div>
+          <span class="badge">Graduate Merit</span>
+        </div>
+        <div class="years">2022 &ndash; 2025</div>
+        <div class="full">
+          <div class="label">Relevant studies</div>
+          <div class="tags">
+            <span class="tag neutral">Mathematical Statistics</span>
+            <span class="tag neutral">Financial Engineering</span>
+            <span class="tag neutral">Operational Risk Management</span>
+            <span class="tag neutral">Investment &amp; Portfolio Management</span>
+            <span class="tag neutral">Insurance &amp; Alternative Risk Transfer</span>
+            <span class="tag neutral">Economics</span>
+            <span class="tag neutral">Pension Design &amp; Valuation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="sec-eyebrow">03 &middot; Selected work</div>
+      <h2>Project portfolio</h2>
+
+      <article class="card project reveal">
+        <div class="viz">
+          <svg viewBox="0 0 480 280" role="img" aria-label="Illustrative chart: a historical line followed by a dashed forecast with a widening uncertainty band">
+            <defs>
+              <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#3ecfb8" stop-opacity=".38"/>
+                <stop offset="1" stop-color="#3ecfb8" stop-opacity=".06"/>
+              </linearGradient>
+            </defs>
+            <g stroke="#ffffff" stroke-opacity=".09" stroke-width="1">
+              <path d="M20 40H460M20 90H460M20 140H460M20 190H460M20 240H460"/>
+            </g>
+            <!-- forecast region marker -->
+            <path d="M250 24V250" stroke="#ffffff" stroke-opacity=".28" stroke-dasharray="4 6"/>
+            <text x="258" y="40" fill="#9fb1c5" font-size="12" letter-spacing="1.4" font-family="system-ui,sans-serif">FORECAST</text>
+            <text x="30" y="40" fill="#9fb1c5" font-size="12" letter-spacing="1.4" font-family="system-ui,sans-serif">HISTORY</text>
+            <!-- uncertainty band -->
+            <path d="M250 150L310 138L370 112L430 84L452 72L452 176L430 168L370 160L310 168L250 150Z" fill="url(#band)"/>
+            <!-- historical line -->
+            <path d="M30 196L74 176L118 188L162 152L206 164L250 150" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- forecast line -->
+            <path d="M250 150L310 152L370 136L430 126L452 124" fill="none" stroke="#3ecfb8" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+            <g fill="#ffffff">
+              <circle cx="30" cy="196" r="4"/><circle cx="74" cy="176" r="4"/><circle cx="118" cy="188" r="4"/><circle cx="162" cy="152" r="4"/><circle cx="206" cy="164" r="4"/>
+            </g>
+            <circle cx="250" cy="150" r="6" fill="#0e1a2b" stroke="#3ecfb8" stroke-width="3"/>
+          </svg>
+          <div class="note">Illustrative graphic, not project data.</div>
+        </div>
+        <div class="body">
+          <div class="eyebrow">Forecasting / Agriculture</div>
+          <h3>El Ni&ntilde;o and Zambia's maize production</h3>
+          <p class="muted">A forecasting project exploring the potential effects of El Ni&ntilde;o on maize production in 2027, using Python and publicly available data including World Bank sources.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Forecasting</span>
+            <span class="tag">Open data</span>
+            <span class="tag">World Bank</span>
+          </div>
+          <div class="btn-row">
+            <!-- El Nino project button (link comes from LINKS.elnino above) -->
+            <a class="btn btn-primary" data-link="elnino">
+              View project
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <!-- shown only while LINKS.elnino is empty -->
+          <p class="muted small" data-missing="elnino" style="margin:0">Project report and code link to be added.</p>
+        </div>
+      </article>
+
+      <div class="soon reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-6"/></svg></div>
+        <div><strong>More analytical work on the way</strong>Additional projects, notebooks and visualisations will be added as they are completed.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-eyebrow">04 &middot; Capabilities</div>
+      <h2>Technical &amp; professional skills</h2>
+
+      <div class="grid-2">
+        <div class="card reveal">
+          <h3>Tools</h3>
+          <div class="tags"><span class="tag">Python</span><span class="tag">R</span><span class="tag">SQL</span><span class="tag">Microsoft Excel</span></div>
+        </div>
+        <div class="card reveal">
+          <h3>Quantitative foundations</h3>
+          <div class="tags"><span class="tag">Statistics</span><span class="tag">Risk management</span><span class="tag">Financial modelling</span><span class="tag">Data analysis</span></div>
+        </div>
+        <div class="card reveal" style="grid-column:1/-1">
+          <h3>Professional strengths</h3>
+          <div class="tags"><span class="tag neutral">Problem-solving</span><span class="tag neutral">Attention to detail</span><span class="tag neutral">Corporate communication</span><span class="tag neutral">Planning and organisation</span><span class="tag neutral">Ethical leadership</span></div>
+        </div>
+      </div>
+
+      <h2 class="sub">Certifications</h2>
+      <div class="card reveal">
+        <div class="certs">
+          <div class="cert">
+            <div class="issuer">University of Zambia</div>
+            <ul>
+              <li><span class="what">R Programming</span><span>2024</span></li>
+              <li><span class="what">Python Programming</span><span>2025</span></li>
+              <li><span class="what">SQL Programming</span><span>2025</span></li>
+              <li><span class="what">Microsoft Excel</span><span>2025</span></li>
+              <li><span class="what">Digital Marketing</span><span>2023</span></li>
+            </ul>
+          </div>
+          <div>
+            <div class="cert">
+              <div class="issuer">WorldQuant University</div>
+              <ul><li><span class="what">Data Science Lab</span><span>2026</span></li></ul>
+            </div>
+            <div class="cert" style="margin-top:22px">
+              <div class="issuer">UniAthena</div>
+              <ul><li><span class="what">Basics of Data Science</span><span>2026</span></li></ul>
+            </div>
+            <div class="cert" style="margin-top:22px">
+              <div class="issuer">FNB App Academy</div>
+              <ul><li><span class="what">Higher Certificate in Digital Entrepreneurship</span><span>2026</span></li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LEADERSHIP ============ -->
+  <section id="leadership">
+    <div class="wrap">
+      <div class="sec-eyebrow">05 &middot; Leadership</div>
+      <h2>Leadership &amp; involvement</h2>
+      <div class="card reveal">
+        <h3>UNZA Actuarial Science Association</h3>
+        <ul class="roles">
+          <li><span class="r">Internship Coordinator</span><span class="d">February &ndash; October 2025</span></li>
+          <li><span class="r">Projects Coordinator</span><span class="d">February &ndash; December 2024</span></li>
+          <li><span class="r">Member</span><span class="d">February 2022 &ndash; Present</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="sec-eyebrow">06 &middot; Connect</div>
+      <h2>Let's connect</h2>
+      <p>Open to relevant opportunities in data analytics, actuarial services, risk management and graduate development.</p>
+      <div class="btn-row">
+        <!-- LinkedIn button (link comes from LINKS.linkedin above) -->
+        <a class="btn btn-light" data-link="linkedin">
+          Connect on LinkedIn
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+        <!-- CV button (link comes from LINKS.cv above) -->
+        <a class="btn btn-outline-light" data-link="cv">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
+          Download CV
+        </a>
+      </div>
+      <!-- Optional: to show an email button, add this inside the btn-row above
+           (use an address you are happy to make public):
+           <a class="btn btn-outline-light" href="mailto:you@example.com">Email me</a> -->
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; <span id="yr">2026</span> Niza Kunda &middot; Personal portfolio</div>
+    <div class="f-links">
+      <a data-link="linkedin">LinkedIn</a>
+      <a data-link="cv">CV</a>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Wire up links from the LINKS block at the top of the page */
+document.querySelectorAll('[data-link]').forEach(function(el){
+  var url = (LINKS[el.dataset.link] || '').trim();
+  if (url) {
+    el.href = url;
+    el.target = '_blank';
+    el.rel = 'noopener';
+  } else {
+    el.hidden = true;
+  }
+});
+document.querySelectorAll('[data-missing]').forEach(function(el){
+  el.hidden = !!(LINKS[el.dataset.missing] || '').trim();
+});
+
+/* Footer year */
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+/* Reveal on scroll */
+var reveals = [].slice.call(document.querySelectorAll('.reveal'));
+if ('IntersectionObserver' in window) {
+  var ro = new IntersectionObserver(function(entries, obs){
+    entries.forEach(function(e){
+      if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(function(el){ ro.observe(el); });
+} else {
+  reveals.forEach(function(el){ el.classList.add('in'); });
+}
+
+/* Highlight the current section in the navigation */
+if ('IntersectionObserver' in window) {
+  var navLinks = [].slice.call(document.querySelectorAll('.links a'));
+  var so = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (!e.isIntersecting) return;
+      navLinks.forEach(function(a){ a.removeAttribute('aria-current'); });
+      var a = document.querySelector('.links a[href="#' + e.target.id + '"]');
+      if (a) a.setAttribute('aria-current', 'true');
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  [].slice.call(document.querySelectorAll('main section[id]')).forEach(function(s){ so.observe(s); });
+}
+</script>
+</body>
+</html>
